@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>簡單實用英語學習指南</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-light: #eeeffe;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 16px 12px 60px 12px;
+        }
+
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 10px 5px;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: -0.02em;
+            margin-bottom: 6px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .controls-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            padding: 16px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .controls-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .control-group label {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .voice-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: var(--primary-light);
+            color: var(--primary);
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+        }
+
+        .control-group input[type="range"] {
+            flex: 1;
+            padding: 6px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            outline: none;
+            background-color: #f8fafc;
+        }
+
+        .speed-val {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--primary);
+            min-width: 40px;
+            text-align: right;
+        }
+
+        .search-container {
+            position: relative;
+            width: 100%;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 12px 16px 12px 40px;
+            font-size: 0.95rem;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background-color: #f8fafc;
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            pointer-events: none;
+        }
+
+        .category-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 4px;
+        }
+
+        .pill-btn {
+            background-color: #f1f5f9;
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            padding: 10px 14px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
+        }
+
+        .pill-btn.active {
+            background-color: var(--primary) !important;
+            color: #ffffff !important;
+            border-color: var(--primary) !important;
+            box-shadow: 0 2px 6px rgba(79, 70, 229, 0.3);
+        }
+
+        .section-block {
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin: 20px 0 10px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .table-card {
+            background: var(--card-bg);
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        thead {
+            background-color: #f1f5f9;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            padding: 12px 14px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-muted);
+        }
+
+        tbody tr {
+            border-bottom: 1px solid var(--border);
+        }
+
+        tbody tr:last-child {
+            border-bottom: none;
+        }
+
+        td {
+            padding: 14px;
+            vertical-align: middle;
+        }
+
+        .english-text {
+            font-weight: 700;
+            color: var(--text-main);
+            font-size: 1.05rem;
+        }
+
+        .phonetic-text {
+            font-size: 0.85rem;
+            color: var(--primary);
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        .canto-cell {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .canto-icon {
+            font-size: 1.6rem;
+            line-height: 1;
+            flex-shrink: 0;
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f1f5f9;
+            border-radius: 8px;
+        }
+
+        .canto-text {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1e1b4b;
+        }
+
+        .action-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-audio {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            background-color: var(--primary-light);
+            color: var(--primary);
+            border: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
+        }
+
+        .btn-translate {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            padding: 8px;
+            border-radius: 8px;
+            text-decoration: none;
+            border: 1px solid var(--border);
+            touch-action: manipulation;
+        }
+
+        .btn-translate svg {
+            width: 15px;
+            height: 15px;
+            fill: currentColor;
+        }
+
+        .tip-banner {
+            margin-top: 20px;
+            padding: 14px;
+            background-color: #e0f2fe;
+            border: 1px solid #bae6fd;
+            border-radius: 12px;
+            color: #0369a1;
+            font-size: 0.88rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        @media (max-width: 640px) {
+            th, td {
+                padding: 10px 12px;
+            }
+            .action-btns {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .btn-audio {
+                padding: 7px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>簡單實用英語學習指南</h1>
+        <p>專為日常生活設計的最簡短英文短語，配以 Daniel (英式發音) 及廣東話對照</p>
+    </header>
+
+    <div class="controls-card">
+        <div class="controls-row">
+            <div class="control-group">
+                <label>朗讀人聲：</label>
+                <div class="voice-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                        <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                    </svg>
+                    Daniel (標準英式男聲 En-GB)
+                </div>
+            </div>
+            <div class="control-group">
+                <label for="speedRange">朗讀語速：</label>
+                <input type="range" id="speedRange" min="0.5" max="1.0" step="0.05" value="0.70">
+                <span class="speed-val" id="speedVal">0.70x</span>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="searchInput" class="search-input" placeholder="搜尋英文單詞或廣東話翻譯...">
+        </div>
+
+        <div class="category-pills" id="pillsGroup">
+            <button type="button" class="pill-btn active" data-theme="all">✨ 全部主題</button>
+            <button type="button" class="pill-btn" data-theme="daily">💬 1. 日常禮貌社交</button>
+            <button type="button" class="pill-btn" data-theme="travel">🚆 2. 交通與問路</button>
+            <button type="button" class="pill-btn" data-theme="food">🇬🇧 3. 餐廳與點餐</button>
+            <button type="button" class="pill-btn" data-theme="describe">🌤️ 4. 描述與天氣</button>
+            <button type="button" class="pill-btn" data-theme="shopping_hotel">🛍️ 5. 購物與酒店</button>
+            <button type="button" class="pill-btn" data-theme="places">🏰 6. 想去的地方</button>
+        </div>
+    </div>
+
+    <!-- REORDERED SECTIONS: DAILY FIRST -->
+    <div id="sec-daily" class="section-block">
+        <div class="section-title">💬 主題 1：日常禮貌與交流 (Daily Phrases & Communication)</div>
+        <div class="table-card">
+            <table>
+                <thead><tr><th>英文短語及發音提示</th><th>廣東話翻譯</th><th>發音及翻譯</th></tr></thead>
+                <tbody>
+                    <tr><td><div class="english-text">How are you?</div><div class="phonetic-text">讀音：how ah yoo?</div></td><td><div class="canto-cell"><span class="canto-icon">👋</span><span class="canto-text">你好嗎？ / 近來點呀？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="How are you?">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=How%20are%20you%3F&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Good, thank you</div><div class="phonetic-text">讀音：good, thank yoo</div></td><td><div class="canto-cell"><span class="canto-icon">😊</span><span class="canto-text">好好，多謝你</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Good, thank you">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Good%2C%20thank%20you&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Cheers</div><div class="phonetic-text">讀音：cheerz</div></td><td><div class="canto-cell"><span class="canto-icon">🍻</span><span class="canto-text">多謝 / 唔該 / 乾杯（英國極常用口頭禪，表示感謝或打招呼）</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Cheers">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Cheers&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">I don't understand</div><div class="phonetic-text">讀音：eye dohn-t un-duh-STAND</div></td><td><div class="canto-cell"><span class="canto-icon">🤷‍♂️</span><span class="canto-text">我聽唔懂 / 我唔明白</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="I don't understand">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=I%20don't%20understand&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Slower, please</div><div class="phonetic-text">讀音：SLOH-uh, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🐢</span><span class="canto-text">請講慢少少</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Slower, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Slower%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">I only speak a little English</div><div class="phonetic-text">讀音：eye OHN-lee speek uh LIT-ul ING-glish</div></td><td><div class="canto-cell"><span class="canto-icon">👌</span><span class="canto-text">我只會講少少英文</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="I only speak a little English">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=I%20only%20speak%20a%20little%20English&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Thank you</div><div class="phonetic-text">讀音：thank yoo</div></td><td><div class="canto-cell"><span class="canto-icon">🙏</span><span class="canto-text">多謝 / 唔該</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Thank you">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Thank%20you&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Excuse me</div><div class="phonetic-text">讀音：ik-SKYOOZ mee</div></td><td><div class="canto-cell"><span class="canto-icon">🙋</span><span class="canto-text">請問 / 唔該 (打擾一下)</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Excuse me">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Excuse%20me&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Help, please</div><div class="phonetic-text">讀音：help, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🆘</span><span class="canto-text">請幫忙 / 救命</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Help, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Help%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">what would you like to do</div><div class="phonetic-text">讀音：wut wood yoo like tuh doo</div></td><td><div class="canto-cell"><span class="canto-icon">❓</span><span class="canto-text">你想做啲咩？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="what would you like to do">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=what%20would%20you%20like%20to%20do&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">what do you usually do</div><div class="phonetic-text">讀音：wut doo yoo YOO-zhoo-uh-lee doo</div></td><td><div class="canto-cell"><span class="canto-icon">📅</span><span class="canto-text">你平時通常做啲咩？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="what do you usually do">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=what%20do%20you%20usually%20do&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="sec-travel" class="section-block">
+        <div class="section-title">🚆 主題 2：交通問路與買車票 (Directions & Tickets)</div>
+        <div class="table-card">
+            <table>
+                <thead><tr><th>英文短語及發音提示</th><th>廣東話翻譯</th><th>發音及翻譯</th></tr></thead>
+                <tbody>
+                    <tr><td><div class="english-text">where</div><div class="phonetic-text">讀音：wair</div></td><td><div class="canto-cell"><span class="canto-icon">📍</span><span class="canto-text">邊度</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="where">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=where&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Where is...</div><div class="phonetic-text">讀音：wair iz...</div></td><td><div class="canto-cell"><span class="canto-icon">🧭</span><span class="canto-text">...喺邊度？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Where is...">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Where%20is...&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Where is the train station?</div><div class="phonetic-text">讀音：wair iz thuh trayn stay-shun?</div></td><td><div class="canto-cell"><span class="canto-icon">🚆</span><span class="canto-text">火車站喺邊度？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Where is the train station?">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Where%20is%20the%20train%20station%3F&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Where is the Elizabeth Line?</div><div class="phonetic-text">讀音：wair iz thuh ih-LIZ-uh-buth line?</div></td><td><div class="canto-cell"><span class="canto-icon">💜</span><span class="canto-text">伊利沙伯綫喺邊度？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Where is the Elizabeth Line?">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Where%20is%20the%20Elizabeth%20Line%3F&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">How to go to Paddington station?</div><div class="phonetic-text">讀音：how tuh go tuh PAD-ing-tun stay-shun?</div></td><td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">點去帕丁頓車站？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="How to go to Paddington station?">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=How%20to%20go%20to%20Paddington%20station%3F&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Lizzie Line</div><div class="phonetic-text">讀音：LIZ-ee line</div></td><td><div class="canto-cell"><span class="canto-icon">🚇</span><span class="canto-text">伊利沙伯綫 (口語俗稱)</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Lizzie Line">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Lizzie%20Line&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Paddington station</div><div class="phonetic-text">讀音：PAD-ing-tun stay-shun</div></td><td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">帕丁頓車站</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Paddington station">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Paddington%20station&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Maidenhead</div><div class="phonetic-text">讀音：MAY-den-hed</div></td><td><div class="canto-cell"><span class="canto-icon">🏡</span><span class="canto-text">美登希 (地名)</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Maidenhead">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Maidenhead&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">One ticket to Maidenhead, please</div><div class="phonetic-text">讀音：wun TIK-it tuh MAY-den-hed, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">請給我一張去美登希的車票</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="One ticket to Maidenhead, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=One%20ticket%20to%20Maidenhead%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Where is the toilet?</div><div class="phonetic-text">讀音：wair iz thuh toy-lut?</div></td><td><div class="canto-cell"><span class="canto-icon">🚻</span><span class="canto-text">洗手間喺邊度？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Where is the toilet?">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Where%20is%20the%20toilet%3F&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Where is the bus stop?</div><div class="phonetic-text">讀音：wair iz thuh bus stop?</div></td><td><div class="canto-cell"><span class="canto-icon">🏣</span><span class="canto-text">巴士站喺邊度？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Where is the bus stop?">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Where%20is%20the%20bus%20stop%3F&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="sec-food" class="section-block">
+        <div class="section-title">🇬🇧 主題 3：英國餐廳與點餐 (Food & Ordering)</div>
+        <div class="table-card">
+            <table>
+                <thead><tr><th>英文短語及發音提示</th><th>廣東話翻譯</th><th>發音及翻譯</th></tr></thead>
+                <tbody>
+                    <tr><td><div class="english-text">Menu, please</div><div class="phonetic-text">讀音：MEN-yoo, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">📖</span><span class="canto-text">請給我餐牌 / 菜單</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Menu, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Menu%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Fish and chips, please</div><div class="phonetic-text">讀音：fish und chips, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🐟</span><span class="canto-text">請給我炸魚薯條</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Fish and chips, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Fish%20and%20chips%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Tap water, please</div><div class="phonetic-text">讀音：tap wah-tuh, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🚰</span><span class="canto-text">請給我水（免費自來水）</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Tap water, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Tap%20water%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">The bill, please</div><div class="phonetic-text">讀音：thuh bill, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🧾</span><span class="canto-text">請結帳 / 買單</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="The bill, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=The%20bill%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">By card, please</div><div class="phonetic-text">讀音：by card, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">💳</span><span class="canto-text">用信用卡付款（刷卡）</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="By card, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=By%20card%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Takeaway, please</div><div class="phonetic-text">讀音：take-uh-way, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🥡</span><span class="canto-text">外賣 / 外帶</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Takeaway, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Takeaway%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">what would you like to have</div><div class="phonetic-text">讀音：wut wood yoo like tuh hav</div></td><td><div class="canto-cell"><span class="canto-icon">🍽️</span><span class="canto-text">你想食/飲啲咩？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="what would you like to have">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=what%20would%20you%20like%20to%20have&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">I would like to have...</div><div class="phonetic-text">讀音：eye wood like tuh hav...</div></td><td><div class="canto-cell"><span class="canto-icon">🙋‍♂️</span><span class="canto-text">我想點/食...</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="I would like to have...">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=I%20would%20like%20to%20have...&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">lamb</div><div class="phonetic-text">讀音：lam (b 不發音)</div></td><td><div class="canto-cell"><span class="canto-icon">🍖</span><span class="canto-text">羊肉</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="lamb">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=lamb&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">salmon</div><div class="phonetic-text">讀音：SAM-un (l 不發音)</div></td><td><div class="canto-cell"><span class="canto-icon">🐟</span><span class="canto-text">三文魚</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="salmon">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=salmon&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">soup</div><div class="phonetic-text">讀音：soop</div></td><td><div class="canto-cell"><span class="canto-icon">🥣</span><span class="canto-text">湯</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="soup">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=soup&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">salad</div><div class="phonetic-text">讀音：SAL-ud</div></td><td><div class="canto-cell"><span class="canto-icon">🥗</span><span class="canto-text">沙律</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="salad">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=salad&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">gelato</div><div class="phonetic-text">讀音：juh-LAH-toh</div></td><td><div class="canto-cell"><span class="canto-icon">🍨</span><span class="canto-text">意式雪糕</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="gelato">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=gelato&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">eating</div><div class="phonetic-text">讀音：EE-ting</div></td><td><div class="canto-cell"><span class="canto-icon">😋</span><span class="canto-text">食嘢</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="eating">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=eating&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="sec-describe" class="section-block">
+        <div class="section-title">🌤️ 主題 4：描述事物與天氣 (Describing Things & Weather)</div>
+        <div class="table-card">
+            <table>
+                <thead><tr><th>英文短語及發音提示</th><th>廣東話翻譯</th><th>發音及翻譯</th></tr></thead>
+                <tbody>
+                    <tr><td><div class="english-text">Very beautiful</div><div class="phonetic-text">讀音：VEH-ree BYOO-tuh-ful</div></td><td><div class="canto-cell"><span class="canto-icon">✨</span><span class="canto-text">好靚 / 非常美麗</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Very beautiful">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Very%20beautiful&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Cows</div><div class="phonetic-text">讀音：kowz</div></td><td><div class="canto-cell"><span class="canto-icon">🐄</span><span class="canto-text">牛 / 乳牛</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Cows">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Cows&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Windy</div><div class="phonetic-text">讀音：WIN-dee</div></td><td><div class="canto-cell"><span class="canto-icon">💨</span><span class="canto-text">大風 / 風很大</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Windy">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Windy&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Cold</div><div class="phonetic-text">讀音：kohld</div></td><td><div class="canto-cell"><span class="canto-icon">❄️</span><span class="canto-text">好凍 / 冰冷</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Cold">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Cold&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="sec-shopping_hotel" class="section-block">
+        <div class="section-title">🛍️ 主題 5：購物與酒店住宿 (Shopping & Hotel)</div>
+        <div class="table-card">
+            <table>
+                <thead><tr><th>英文短語及發音提示</th><th>廣東話翻譯</th><th>發音及翻譯</th></tr></thead>
+                <tbody>
+                    <tr><td><div class="english-text">How much is this?</div><div class="phonetic-text">讀音：how much iz this?</div></td><td><div class="canto-cell"><span class="canto-icon">🏷️</span><span class="canto-text">呢個幾多錢？</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="How much is this?">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=How%20much%20is%20this%3F&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Check in, please</div><div class="phonetic-text">讀音：check in, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🔑</span><span class="canto-text">辦理入住登記</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Check in, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Check%20in%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Check out, please</div><div class="phonetic-text">讀音：check out, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">🧳</span><span class="canto-text">辦理退房結帳</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Check out, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Check%20out%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Wi-Fi password, please</div><div class="phonetic-text">讀音：wy-fy pass-wurd, pleez</div></td><td><div class="canto-cell"><span class="canto-icon">📶</span><span class="canto-text">請給我 Wi-Fi 密碼</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Wi-Fi password, please">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Wi-Fi%20password%2C%20please&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">shopping</div><div class="phonetic-text">讀音：SHOP-ing</div></td><td><div class="canto-cell"><span class="canto-icon">🛍️</span><span class="canto-text">買嘢 / 行街</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="shopping">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=shopping&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="sec-places" class="section-block">
+        <div class="section-title">🏰 主題 6：想去的地方 (Places to Go)</div>
+        <div class="table-card">
+            <table>
+                <thead><tr><th>英文短語及發音提示</th><th>廣東話翻譯</th><th>發音及翻譯</th></tr></thead>
+                <tbody>
+                    <tr><td><div class="english-text">Japan</div><div class="phonetic-text">讀音：juh-PAN</div></td><td><div class="canto-cell"><span class="canto-icon">🗾</span><span class="canto-text">日本</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Japan">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Japan&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">where in Japan</div><div class="phonetic-text">讀音：wair in juh-PAN</div></td><td><div class="canto-cell"><span class="canto-icon">⛩️</span><span class="canto-text">日本邊度</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="where in Japan">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=where%20in%20Japan&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Tokyo</div><div class="phonetic-text">讀音：TOH-kee-oh</div></td><td><div class="canto-cell"><span class="canto-icon">🏙️</span><span class="canto-text">東京</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Tokyo">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Tokyo&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Edinburgh</div><div class="phonetic-text">讀音：ED-in-bruh</div></td><td><div class="canto-cell"><span class="canto-icon">🏰</span><span class="canto-text">愛丁堡 (蘇格蘭首府)</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Edinburgh">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Edinburgh&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Glasgow</div><div class="phonetic-text">讀音：GLAZ-goh</div></td><td><div class="canto-cell"><span class="canto-icon">🏙️</span><span class="canto-text">格拉斯哥</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Glasgow">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Glasgow&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">Highland</div><div class="phonetic-text">讀音：HI-lund</div></td><td><div class="canto-cell"><span class="canto-icon">⛰️</span><span class="canto-text">蘇格蘭高地</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="Highland">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=Highland&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                    <tr><td><div class="english-text">I like traveling</div><div class="phonetic-text">讀音：eye like TRAV-uh-ling</div></td><td><div class="canto-cell"><span class="canto-icon">✈️</span><span class="canto-text">我鍾意旅行</span></div></td><td><div class="action-btns"><button type="button" class="btn-audio" data-speech="I like traveling">🔊 播放發音</button><a href="https://translate.google.com/?sl=en&tl=yue&text=I%20like%20traveling&op=translate" target="_blank" class="btn-translate">🔗</a></div></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="tip-banner">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+        </svg>
+        <span><strong>學習建議：</strong> 點擊「主題按鈕」即可切換顯示對應分類！點擊「播放發音」即可收聽 Daniel 標準英式英語發音。</span>
+    </div>
+</div>
+
+<script>
+// PURE IMMEDIATE EXECUTION - NO DOMCONTENTLOADED WRAPPER (FIXES IPHONE SAFARI DELAY)
+var danielVoiceObj = null;
+
+function updateSpeedDisplay() {
+    var speedEl = document.getElementById('speedRange');
+    var valEl = document.getElementById('speedVal');
+    if (speedEl && valEl) {
+        valEl.textContent = parseFloat(speedEl.value).toFixed(2) + 'x';
+    }
+}
+
+function findDanielVoice() {
+    if (!('speechSynthesis' in window)) return;
+    var voices = window.speechSynthesis.getVoices();
+    for (var i = 0; i < voices.length; i++) {
+        if (voices[i].name.indexOf('Daniel') !== -1 && (voices[i].lang === 'en-GB' || voices[i].lang === 'en_GB')) {
+            danielVoiceObj = voices[i];
+            return;
+        }
+    }
+    for (var j = 0; j < voices.length; j++) {
+        if (voices[j].name.indexOf('Daniel') !== -1) {
+            danielVoiceObj = voices[j];
+            return;
+        }
+    }
+    for (var k = 0; k < voices.length; k++) {
+        if (voices[k].lang === 'en-GB' || voices[k].lang === 'en_GB') {
+            danielVoiceObj = voices[k];
+            return;
+        }
+    }
+}
+
+function playText(text) {
+    if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        var utterance = new SpeechSynthesisUtterance(text);
+        var speedEl = document.getElementById('speedRange');
+        var speed = speedEl ? parseFloat(speedEl.value) : 0.7;
+        utterance.rate = speed;
+
+        if (danielVoiceObj) {
+            utterance.voice = danielVoiceObj;
+            utterance.lang = danielVoiceObj.lang;
+        } else {
+            utterance.lang = 'en-GB';
+        }
+
+        window.speechSynthesis.speak(utterance);
+    } else {
+        alert("此瀏覽器不支援語音播放，請點擊右側連結使用 Google 翻譯發音！");
+    }
+}
+
+// Global Theme Toggle Function
+function switchTheme(theme) {
+    var pills = document.querySelectorAll('.pill-btn');
+    for (var i = 0; i < pills.length; i++) {
+        pills[i].classList.remove('active');
+        if (pills[i].getAttribute('data-theme') === theme) {
+            pills[i].classList.add('active');
+        }
+    }
+
+    var sections = document.querySelectorAll('.section-block');
+    for (var j = 0; j < sections.length; j++) {
+        if (theme === 'all') {
+            sections[j].style.display = 'block';
+        } else {
+            if (sections[j].id === 'sec-' + theme) {
+                sections[j].style.display = 'block';
+            } else {
+                sections[j].style.display = 'none';
+            }
+        }
+    }
+
+    var searchInput = document.getElementById('searchInput');
+    if (searchInput) searchInput.value = '';
+}
+
+// Global Instant Search Function
+function doSearch() {
+    var searchInput = document.getElementById('searchInput');
+    if (!searchInput) return;
+
+    var query = searchInput.value.toLowerCase().trim();
+    var rows = document.querySelectorAll('tbody tr');
+    var sections = document.querySelectorAll('.section-block');
+
+    if (query === '') {
+        var activePill = document.querySelector('.pill-btn.active');
+        var activeTheme = activePill ? activePill.getAttribute('data-theme') : 'all';
+        for (var i = 0; i < sections.length; i++) {
+            if (activeTheme === 'all' || sections[i].id === 'sec-' + activeTheme) {
+                sections[i].style.display = 'block';
+            } else {
+                sections[i].style.display = 'none';
+            }
+        }
+        for (var r = 0; r < rows.length; r++) {
+            rows[r].style.display = '';
+        }
+        return;
+    }
+
+    for (var s = 0; s < sections.length; s++) {
+        sections[s].style.display = 'block';
+    }
+
+    for (var k = 0; k < rows.length; k++) {
+        var text = rows[k].innerText.toLowerCase();
+        if (text.indexOf(query) !== -1) {
+            rows[k].style.display = '';
+        } else {
+            rows[k].style.display = 'none';
+        }
+    }
+}
+
+// Attach listeners immediately and handle touch events directly
+function initApp() {
+    var speedRange = document.getElementById('speedRange');
+    if (speedRange) {
+        speedRange.addEventListener('input', updateSpeedDisplay);
+        speedRange.addEventListener('change', updateSpeedDisplay);
+    }
+
+    var searchInput = document.getElementById('searchInput');
+    if (searchInput) {
+        searchInput.addEventListener('input', doSearch);
+        searchInput.addEventListener('keyup', doSearch);
+        searchInput.addEventListener('change', doSearch);
+    }
+
+    // Touch & Click event handler for entire page
+    function handleGlobalTap(e) {
+        var target = e.target;
+
+        // Theme Pills
+        while (target && target !== document.body && !target.classList.contains('pill-btn') && !target.classList.contains('btn-audio')) {
+            target = target.parentNode;
+        }
+
+        if (target && target.classList.contains('pill-btn')) {
+            var theme = target.getAttribute('data-theme');
+            if (theme) switchTheme(theme);
+        } else if (target && target.classList.contains('btn-audio')) {
+            var speechText = target.getAttribute('data-speech');
+            if (speechText) playText(speechText);
+        }
+    }
+
+    document.addEventListener('click', handleGlobalTap, true);
+    document.addEventListener('touchend', function(e) {
+        // Prevent click delay on iOS
+        var target = e.target;
+        if (target && (target.classList.contains('pill-btn') || target.closest('.pill-btn') || target.classList.contains('btn-audio') || target.closest('.btn-audio'))) {
+            handleGlobalTap(e);
+        }
+    }, {passive: true});
+
+    if ('speechSynthesis' in window) {
+        findDanielVoice();
+        window.speechSynthesis.onvoiceschanged = findDanielVoice;
+    }
+}
+
+// Run immediately and on DOM load
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initApp);
+} else {
+    initApp();
+}
+</script>
+
+</body>
+</html>
