@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>英國旅行實用英語學習指南</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--primary:#4f46e5;--primary-light:#eeeffe;--bg:#f8fafc;--card-bg:#fff;--text-main:#0f172a;--text-muted:#64748b;--border:#e2e8f0;--shadow:0 4px 6px -1px rgba(0,0,0,.05);--shadow-lg:0 10px 25px -5px rgba(0,0,0,.08)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Plus Jakarta Sans','Noto Sans TC',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text-main);line-height:1.6;padding:16px 12px 60px}
+.container{max-width:960px;margin:0 auto}
+header{text-align:center;margin-bottom:20px;padding:10px 5px}
+header h1{font-size:1.8rem;font-weight:700;margin-bottom:6px}
+header p{color:var(--text-muted);font-size:.95rem}
+.controls-card{background:#fff;border-radius:16px;border:1px solid var(--border);box-shadow:var(--shadow);padding:16px;margin-bottom:20px;display:flex;flex-direction:column;gap:14px}
+.controls-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.control-group{display:flex;align-items:center;gap:8px;flex:1;min-width:200px}
+.control-group label{font-size:.85rem;font-weight:700;color:var(--text-muted);white-space:nowrap}
+.voice-badge{display:inline-flex;align-items:center;gap:6px;background:var(--primary-light);color:var(--primary);font-weight:700;padding:6px 12px;border-radius:8px;font-size:.85rem}
+.control-group input[type=range]{flex:1;padding:6px}
+.speed-val{font-size:.9rem;font-weight:700;color:var(--primary);min-width:40px;text-align:right}
+.search-input{width:100%;padding:12px 16px;font-size:.95rem;border-radius:10px;border:1px solid var(--border);background:#f8fafc;outline:none}
+.category-pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill-btn{background:#f1f5f9;color:var(--text-muted);border:1px solid var(--border);padding:10px 14px;border-radius:20px;font-size:.88rem;font-weight:700;cursor:pointer}
+.pill-btn.active{background:var(--primary)!important;color:#fff!important;border-color:var(--primary)!important;box-shadow:0 2px 6px rgba(79,70,229,.3)}
+.section-block{margin-bottom:24px}
+.section-title{font-size:1.15rem;font-weight:700;margin:20px 0 10px}
+.table-card{background:#fff;border-radius:14px;border:1px solid var(--border);box-shadow:var(--shadow-lg);overflow:hidden}
+table{width:100%;border-collapse:collapse;text-align:left}
+thead{background:#f1f5f9;border-bottom:1px solid var(--border)}
+th{padding:12px 14px;font-size:.85rem;font-weight:700;color:var(--text-muted)}
+tbody tr{border-bottom:1px solid var(--border)}
+tbody tr:last-child{border-bottom:none}
+td{padding:14px;vertical-align:middle}
+.english-text{font-weight:700;color:var(--text-main);font-size:1.08rem}
+.canto-cell{display:flex;align-items:center;gap:10px}
+.canto-icon{font-size:1.5rem;line-height:1;flex-shrink:0;width:38px;height:38px;display:flex;align-items:center;justify-content:center;background:#f1f5f9;border-radius:8px}
+.canto-text{font-size:1.08rem;font-weight:700;color:#1e1b4b}
+.action-btns{display:flex;align-items:center;gap:8px}
+.btn-audio{display:inline-flex;align-items:center;justify-content:center;gap:4px;background:var(--primary-light);color:var(--primary);border:none;padding:9px 12px;border-radius:8px;font-size:.85rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.tip-banner{margin-top:20px;padding:14px;background:#e0f2fe;border:1px solid #bae6fd;border-radius:12px;color:#0369a1;font-size:.88rem}
+@media(max-width:640px){th,td{padding:10px 9px}.action-btns{flex-direction:column;align-items:stretch}.btn-audio{padding:8px}.english-text,.canto-text{font-size:1rem}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>英國旅行實用英語學習指南</h1>
+<p>按主題溫習旅行會真正用到嘅英文，並可直接播放 Daniel 英式發音</p>
+</header>
+<div class="controls-card">
+<div class="controls-row">
+<div class="control-group">
+<label>朗讀人聲：</label>
+<div class="voice-badge">🔊 Daniel（英式發音）</div>
+</div>
+<div class="control-group">
+<label for="speedRange">朗讀語速：</label>
+<input id="speedRange" max="1.0" min="0.5" step="0.05" type="range" value="0.70"/>
+<span class="speed-val" id="speedVal">0.70x</span>
+</div>
+</div>
+<input class="search-input" id="searchInput" placeholder="搜尋英文或廣東話..." type="text"/>
+<div class="category-pills"><button class="pill-btn active" data-theme="all" type="button">✨ 全部主題</button><button class="pill-btn" data-theme="daily" type="button">💬 1. 日常交流</button><button class="pill-btn" data-theme="flight" type="button">✈️ 2. 飛機及轉機</button><button class="pill-btn" data-theme="transport" type="button">🚆 3. 當地交通</button><button class="pill-btn" data-theme="weather" type="button">🌦️ 4. 天氣</button><button class="pill-btn" data-theme="food" type="button">🍽️ 5. 餐廳與食物</button><button class="pill-btn" data-theme="shopping_hotel" type="button">🛍️ 6. 購物、住宿及買票</button><button class="pill-btn" data-theme="maidenhead" type="button">🏡 7. 倫敦、美登希及周邊</button><button class="pill-btn" data-theme="cotswolds" type="button">🏡 8. Cotswolds 鄉村</button><button class="pill-btn" data-theme="glasgow" type="button">🏙️ 9. 格拉斯哥</button><button class="pill-btn" data-theme="edinburgh" type="button">🏰 10. 愛丁堡</button><button class="pill-btn" data-theme="highlands" type="button">⛰️ 11. 蘇格蘭高地</button></div>
+</div>
+<div class="section-block" id="sec-daily">
+<div class="section-title">💬 主題 1：日常交流</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">How are you?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👋</span><span class="canto-text">近排點呀？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How are you?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Good, thank you</div></td>
+<td><div class="canto-cell"><span class="canto-icon">😊</span><span class="canto-text">OK 啦，多謝</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Good, thank you" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I don't understand</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🤷</span><span class="canto-text">我唔明</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I don't understand" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Slower, please</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🐢</span><span class="canto-text">講慢少少</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Slower, please" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I only speak a little English</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👌</span><span class="canto-text">我淨係識少少英文</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I only speak a little English" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Thank you</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🙏</span><span class="canto-text">多謝 / 唔該</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Thank you" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Excuse me</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🙋</span><span class="canto-text">請問 / 唔該</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Excuse me" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Help, please</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🆘</span><span class="canto-text">救命 / 唔該幫幫我</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Help, please" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What would you like to do?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">❓</span><span class="canto-text">你想做咩？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What would you like to do?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What do you usually do?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📅</span><span class="canto-text">你平時通常做啲咩？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What do you usually do?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I like travelling</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✈️</span><span class="canto-text">我鍾意旅行</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I like travelling" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📍</span><span class="canto-text">邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is...?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧭</span><span class="canto-text">……喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is...?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Is it far?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📍</span><span class="canto-text">遠唔遠？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Is it far?" type="button">🔊 播放發音</button></div></td>
+</tr><tr><td><div class="english-text">Is it close?</div></td><td><div class="canto-cell"><span class="canto-icon">📍</span><span class="canto-text">近唔近？</span></div></td><td><div class="action-btns"><button class="btn-audio" data-speech="Is it close?" type="button">🔊 播放發音</button></div></td></tr>
+<tr>
+<td><div class="english-text">How long does it take?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏱️</span><span class="canto-text">要幾耐？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How long does it take?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Let's go</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚶</span><span class="canto-text">我哋走啦</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Let's go" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">We need to go now</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏰</span><span class="canto-text">我哋而家要走啦</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="We need to go now" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Wait a moment</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✋</span><span class="canto-text">等陣</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Wait a moment" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">No problem</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👌</span><span class="canto-text">冇問題</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="No problem" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">That's okay</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🙂</span><span class="canto-text">唔緊要</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="That's okay" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Really?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">❗</span><span class="canto-text">真㗎？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Really?" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-flight">
+<div class="section-title">✈️ 主題 2：飛機、機場及轉機</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">airport</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✈️</span><span class="canto-text">機場</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="airport" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">flight</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛫</span><span class="canto-text">航班 / 班機</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="flight" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">plane</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✈️</span><span class="canto-text">飛機</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="plane" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">passport</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛂</span><span class="canto-text">護照</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="passport" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">boarding pass</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">登機證</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="boarding pass" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">gate</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚪</span><span class="canto-text">登機閘口</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="gate" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">boarding</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛫</span><span class="canto-text">登機</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="boarding" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">departure</div></td>
+<td><div class="canto-cell"><span class="canto-icon">➡️</span><span class="canto-text">出發</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="departure" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">arrival</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⬅️</span><span class="canto-text">到達</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="arrival" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">departure time</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🕐</span><span class="canto-text">起飛時間</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="departure time" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">arrival time</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🕐</span><span class="canto-text">到達時間</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="arrival time" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">luggage</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧳</span><span class="canto-text">行李</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="luggage" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">hand luggage</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👜</span><span class="canto-text">手提行李</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="hand luggage" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">suitcase</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧳</span><span class="canto-text">行李箱</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="suitcase" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">check-in</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✅</span><span class="canto-text">辦理登機</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="check-in" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">security</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔍</span><span class="canto-text">安檢</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="security" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">passport control</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛂</span><span class="canto-text">護照檢查</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="passport control" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">transfer</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔁</span><span class="canto-text">轉機</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="transfer" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">transit</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔄</span><span class="canto-text">過境 / 轉機</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="transit" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">connecting flight</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔗</span><span class="canto-text">轉機航班</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="connecting flight" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">final destination</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎯</span><span class="canto-text">最後目的地</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="final destination" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Our final destination is London.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🇬🇧</span><span class="canto-text">我哋最後目的地係倫敦。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Our final destination is London." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">delayed</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏳</span><span class="canto-text">延誤</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="delayed" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cancelled</div></td>
+<td><div class="canto-cell"><span class="canto-icon">❌</span><span class="canto-text">取消</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cancelled" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">on time</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✅</span><span class="canto-text">準時</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="on time" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is the gate?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚪</span><span class="canto-text">登機閘口喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is the gate?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What time is boarding?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🕐</span><span class="canto-text">幾點登機？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What time is boarding?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What time does the flight leave?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛫</span><span class="canto-text">班機幾點起飛？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What time does the flight leave?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Is the flight delayed?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏳</span><span class="canto-text">班機有冇延誤？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Is the flight delayed?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">We are transferring in Doha.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔁</span><span class="canto-text">我哋喺多哈轉機。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="We are transferring in Doha." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is the transfer area?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧭</span><span class="canto-text">轉機區喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is the transfer area?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is my connecting flight?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔗</span><span class="canto-text">我下一班機喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is my connecting flight?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Do we need to collect our luggage?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧳</span><span class="canto-text">我哋需唔需要攞返行李？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Do we need to collect our luggage?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Does the luggage go straight to Hong Kong?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧳</span><span class="canto-text">行李會唔會直接去香港？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Does the luggage go straight to Hong Kong?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">How long is the transit?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏱️</span><span class="canto-text">轉機要等幾耐？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How long is the transit?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Doha</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌍</span><span class="canto-text">多哈</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Doha" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Hong Kong</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🇭🇰</span><span class="canto-text">香港</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Hong Kong" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Heathrow Airport</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✈️</span><span class="canto-text">希斯路機場</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Heathrow Airport" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Edinburgh Airport</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✈️</span><span class="canto-text">愛丁堡機場</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Edinburgh Airport" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Glasgow Airport</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✈️</span><span class="canto-text">格拉斯哥機場</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Glasgow Airport" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-transport">
+<div class="section-title">🚆 主題 3：當地交通、火車及問路</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">train</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚆</span><span class="canto-text">火車</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="train" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">train station</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">火車站</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="train station" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">GWR (Great Western Railway)</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚆</span><span class="canto-text">英國大西部鐵路 / GWR</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="GWR (Great Western Railway)" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">We are taking a GWR train.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚆</span><span class="canto-text">我哋搭 GWR 火車。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="We are taking a GWR train." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">bus</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚌</span><span class="canto-text">巴士</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="bus" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">bus stop</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚏</span><span class="canto-text">巴士站</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="bus stop" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">taxi</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚕</span><span class="canto-text">的士</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="taxi" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">underground</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚇</span><span class="canto-text">地鐵</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="underground" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Elizabeth Line</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💜</span><span class="canto-text">伊利沙伯綫</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Elizabeth Line" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Lizzie Line</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚇</span><span class="canto-text">伊利沙伯綫嘅口語叫法</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Lizzie Line" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">ticket</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">車票</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="ticket" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">single ticket</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">單程票</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="single ticket" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">return ticket</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">來回票</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="return ticket" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">platform</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">月台</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="platform" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">train time</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🕐</span><span class="canto-text">火車時間</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="train time" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">timetable</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📋</span><span class="canto-text">時刻表</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="timetable" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">departure board</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📺</span><span class="canto-text">出發班次顯示牌</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="departure board" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">next train</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚆</span><span class="canto-text">下一班火車</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="next train" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">next stop</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📍</span><span class="canto-text">下一站</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="next stop" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">delayed</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏳</span><span class="canto-text">延誤</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="delayed" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cancelled</div></td>
+<td><div class="canto-cell"><span class="canto-icon">❌</span><span class="canto-text">取消</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cancelled" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">on time</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✅</span><span class="canto-text">準時</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="on time" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">change trains</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔁</span><span class="canto-text">轉車</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="change trains" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">direct train</div></td>
+<td><div class="canto-cell"><span class="canto-icon">➡️</span><span class="canto-text">直達火車</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="direct train" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">get on</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⬆️</span><span class="canto-text">上車</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="get on" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">get off</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⬇️</span><span class="canto-text">落車</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="get off" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Which platform?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">邊個月台？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Which platform?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What time is the next train?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🕐</span><span class="canto-text">下一班火車幾點？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What time is the next train?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Is this train delayed?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏳</span><span class="canto-text">呢班火車有冇延誤？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Is this train delayed?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Is this the train to Edinburgh?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏰</span><span class="canto-text">呢班係咪去愛丁堡嘅火車？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Is this the train to Edinburgh?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where do we change?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔁</span><span class="canto-text">我哋喺邊度轉車？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where do we change?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">We need to change at Reading.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚆</span><span class="canto-text">我哋要喺 Reading 轉車。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="We need to change at Reading." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is the toilet?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚻</span><span class="canto-text">洗手間喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is the toilet?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is the bus stop?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚏</span><span class="canto-text">巴士站喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is the bus stop?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">How do we get to...?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧭</span><span class="canto-text">點去……？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How do we get to...?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">How long is the journey?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏱️</span><span class="canto-text">車程要幾耐？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How long is the journey?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">One ticket to Maidenhead, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">唔該要一張去美登希嘅車票。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="One ticket to Maidenhead, please." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Paddington Station</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">Paddington 車站</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Paddington Station" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Reading</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">Reading</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Reading" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Maidenhead</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏡</span><span class="canto-text">美登希</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Maidenhead" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-weather">
+<div class="section-title">🌦️ 主題 4：天氣</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">weather</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌦️</span><span class="canto-text">天氣</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="weather" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">sunny</div></td>
+<td><div class="canto-cell"><span class="canto-icon">☀️</span><span class="canto-text">天晴 / 有太陽</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="sunny" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cloudy</div></td>
+<td><div class="canto-cell"><span class="canto-icon">☁️</span><span class="canto-text">多雲</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cloudy" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">windy</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💨</span><span class="canto-text">大風</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="windy" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">very windy</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💨</span><span class="canto-text">好大風</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="very windy" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cold</div></td>
+<td><div class="canto-cell"><span class="canto-icon">❄️</span><span class="canto-text">凍</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cold" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">very cold</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥶</span><span class="canto-text">好凍</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="very cold" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">freezing</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥶</span><span class="canto-text">凍到不得了</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="freezing" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cool</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌬️</span><span class="canto-text">涼</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cool" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">warm</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌤️</span><span class="canto-text">暖</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="warm" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">hot</div></td>
+<td><div class="canto-cell"><span class="canto-icon">☀️</span><span class="canto-text">熱</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="hot" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">raining</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌧️</span><span class="canto-text">落雨</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="raining" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's raining.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌧️</span><span class="canto-text">落緊雨。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's raining." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">drizzle</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌦️</span><span class="canto-text">毛毛雨</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="drizzle" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">heavy rain</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌧️</span><span class="canto-text">大雨</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="heavy rain" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">fog</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌫️</span><span class="canto-text">霧</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="fog" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">foggy</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌫️</span><span class="canto-text">有霧</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="foggy" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">wet</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💧</span><span class="canto-text">濕</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="wet" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">dry</div></td>
+<td><div class="canto-cell"><span class="canto-icon">☀️</span><span class="canto-text">乾爽</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="dry" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">The weather is good.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌤️</span><span class="canto-text">天氣幾好。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="The weather is good." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">The weather isn't very good.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">☁️</span><span class="canto-text">天氣麻麻。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="The weather isn't very good." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's very cold today.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥶</span><span class="canto-text">今日好凍。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's very cold today." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's very windy today.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💨</span><span class="canto-text">今日好大風。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's very windy today." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's raining again.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌧️</span><span class="canto-text">又落雨。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's raining again." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">umbrella</div></td>
+<td><div class="canto-cell"><span class="canto-icon">☂️</span><span class="canto-text">雨遮</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="umbrella" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">coat / jacket</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧥</span><span class="canto-text">外套</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="coat / jacket" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-food">
+<div class="section-title">🍽️ 主題 5：餐廳與食物</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">restaurant</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍽️</span><span class="canto-text">餐廳</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="restaurant" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">menu</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📖</span><span class="canto-text">餐牌</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="menu" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Menu, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📖</span><span class="canto-text">唔該要餐牌。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Menu, please." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">breakfast</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍳</span><span class="canto-text">早餐</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="breakfast" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">lunch</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥪</span><span class="canto-text">午餐</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="lunch" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">dinner</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍽️</span><span class="canto-text">晚餐</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="dinner" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What would you like to have?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">❓</span><span class="canto-text">你想食 / 飲啲咩？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What would you like to have?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I would like to have...</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🙋</span><span class="canto-text">我想食 / 要……</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I would like to have..." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What would you like to drink?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥤</span><span class="canto-text">你想飲啲咩？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What would you like to drink?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Fish and chips, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🐟</span><span class="canto-text">我要炸魚薯條。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Fish and chips, please." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">lamb</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍖</span><span class="canto-text">羊肉</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="lamb" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">salmon</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🐟</span><span class="canto-text">三文魚</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="salmon" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">soup</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥣</span><span class="canto-text">湯</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="soup" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">salad</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥗</span><span class="canto-text">沙律</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="salad" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">gelato</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍨</span><span class="canto-text">意式雪糕</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="gelato" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">ice cream</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍦</span><span class="canto-text">雪糕</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="ice cream" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">tea</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍵</span><span class="canto-text">茶</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="tea" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">coffee</div></td>
+<td><div class="canto-cell"><span class="canto-icon">☕</span><span class="canto-text">咖啡</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="coffee" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">water</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💧</span><span class="canto-text">水</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="water" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">tap water</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚰</span><span class="canto-text">自來水</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="tap water" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Tap water, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚰</span><span class="canto-text">唔該要杯水。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Tap water, please." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">delicious</div></td>
+<td><div class="canto-cell"><span class="canto-icon">😋</span><span class="canto-text">好食</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="delicious" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">The food is very good.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">😋</span><span class="canto-text">啲嘢好好食。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="The food is very good." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I'm hungry.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍴</span><span class="canto-text">我肚餓。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I'm hungry." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I'm full.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🙂</span><span class="canto-text">我飽啦。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I'm full." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">takeaway</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥡</span><span class="canto-text">外賣</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="takeaway" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">The bill, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧾</span><span class="canto-text">埋單唔該。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="The bill, please." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">By card, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💳</span><span class="canto-text">用信用卡俾錢。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="By card, please." type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-shopping_hotel">
+<div class="section-title">🛍️ 主題 6：購物、住宿及買票</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">shopping</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛍️</span><span class="canto-text">買嘢 / 行街</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="shopping" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">shop</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏬</span><span class="canto-text">商店</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="shop" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">How much is this?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏷️</span><span class="canto-text">呢個幾錢？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How much is this?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">How much?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💷</span><span class="canto-text">幾錢？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How much?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">expensive</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💷</span><span class="canto-text">貴</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="expensive" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cheap</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏷️</span><span class="canto-text">平</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cheap" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">too expensive</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💸</span><span class="canto-text">太貴</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="too expensive" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I'm just looking.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👀</span><span class="canto-text">我睇下先。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I'm just looking." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I'll take this.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛍️</span><span class="canto-text">我要呢個。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I'll take this." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">hotel</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏨</span><span class="canto-text">酒店</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="hotel" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">apartment</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏠</span><span class="canto-text">公寓</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="apartment" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">room</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛏️</span><span class="canto-text">房</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="room" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">key</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔑</span><span class="canto-text">鎖匙</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="key" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">room key</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🔑</span><span class="canto-text">房卡</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="room key" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">check in</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✅</span><span class="canto-text">入住</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="check in" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">check out</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧳</span><span class="canto-text">退房</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="check out" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Wi-Fi</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📶</span><span class="canto-text">Wi-Fi</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Wi-Fi" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What's the Wi-Fi password?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📶</span><span class="canto-text">Wi-Fi 密碼係咩？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What's the Wi-Fi password?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Can we leave our luggage here?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🧳</span><span class="canto-text">我哋可唔可以放低行李喺度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Can we leave our luggage here?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What time is check-out?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏰</span><span class="canto-text">幾點退房？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What time is check-out?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">We are staying here.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏨</span><span class="canto-text">我哋住喺呢度。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="We are staying here." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">ticket</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">門票 / 車票</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="ticket" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">admission ticket</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎟️</span><span class="canto-text">入場門票</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="admission ticket" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Two adult tickets, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎟️</span><span class="canto-text">唔該要兩張成人票。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Two adult tickets, please." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Can we buy tickets here?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">我哋可唔可以喺度買飛？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Can we buy tickets here?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Do we need to book in advance?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📅</span><span class="canto-text">需唔需要預先訂票？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Do we need to book in advance?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What time does it open?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🕐</span><span class="canto-text">幾點開門？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What time does it open?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">What time does it close?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🕐</span><span class="canto-text">幾點關門？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="What time does it close?" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-maidenhead">
+<div class="section-title">🏡 主題 7：倫敦、美登希及周邊</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">United Kingdom / UK</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🇬🇧</span><span class="canto-text">英國</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="United Kingdom / UK" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">England</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏴</span><span class="canto-text">英格蘭</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="England" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">London</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏙️</span><span class="canto-text">倫敦</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="London" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Heathrow Airport</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✈️</span><span class="canto-text">希斯路機場</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Heathrow Airport" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Maidenhead</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏡</span><span class="canto-text">美登希</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Maidenhead" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Cookham</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏡</span><span class="canto-text">Cookham</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Cookham" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Cliveden</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">Cliveden</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Cliveden" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">National Trust</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌳</span><span class="canto-text">National Trust / 英國國民信託</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="National Trust" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">historic house</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">歷史大宅</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="historic house" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">country house</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏡</span><span class="canto-text">鄉郊大宅</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="country house" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">estate</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌳</span><span class="canto-text">莊園</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="estate" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">grounds</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌿</span><span class="canto-text">莊園範圍 / 戶外地方</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="grounds" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">garden</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌷</span><span class="canto-text">花園</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="garden" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">formal garden</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌹</span><span class="canto-text">正式園林</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="formal garden" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">woodland</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌲</span><span class="canto-text">林地</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="woodland" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">river</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌊</span><span class="canto-text">河</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="river" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">River Thames</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌊</span><span class="canto-text">泰晤士河</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="River Thames" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">viewpoint</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👀</span><span class="canto-text">觀景點</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="viewpoint" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">walking trail</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚶</span><span class="canto-text">步行路線</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="walking trail" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">footpath</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥾</span><span class="canto-text">行人小徑</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="footpath" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">entrance</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚪</span><span class="canto-text">入口</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="entrance" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">entrance ticket</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎟️</span><span class="canto-text">入場票</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="entrance ticket" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">member</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👤</span><span class="canto-text">會員</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="member" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">car park</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🅿️</span><span class="canto-text">停車場</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="car park" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">café</div></td>
+<td><div class="canto-cell"><span class="canto-icon">☕</span><span class="canto-text">咖啡店</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="café" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">gift shop</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎁</span><span class="canto-text">紀念品店</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="gift shop" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">historic</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📜</span><span class="canto-text">有歷史嘅</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="historic" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">beautiful</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✨</span><span class="canto-text">好靚</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="beautiful" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">peaceful</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌿</span><span class="canto-text">好寧靜</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="peaceful" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">The garden is beautiful.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌷</span><span class="canto-text">個花園好靚。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="The garden is beautiful." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Let's walk around the grounds.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚶</span><span class="canto-text">我哋行下個莊園。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Let's walk around the grounds." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is the entrance?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚪</span><span class="canto-text">入口喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is the entrance?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">How do we get down to the river?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌊</span><span class="canto-text">我哋點樣落去河邊？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How do we get down to the river?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Two tickets to Cliveden, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎟️</span><span class="canto-text">唔該要兩張 Cliveden 門票。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Two tickets to Cliveden, please." type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-cotswolds">
+<div class="section-title">🏡 主題 8：Cotswolds 鄉村與小鎮</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">Cotswolds</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏡</span><span class="canto-text">Cotswolds</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Cotswolds" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Moreton-in-Marsh</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">Moreton-in-Marsh</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Moreton-in-Marsh" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Bourton-on-the-Water</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏞️</span><span class="canto-text">Bourton-on-the-Water</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Bourton-on-the-Water" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Lower Slaughter</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏘️</span><span class="canto-text">Lower Slaughter</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Lower Slaughter" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">village</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏘️</span><span class="canto-text">村莊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="village" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">small village</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏡</span><span class="canto-text">小村莊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="small village" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">countryside</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌿</span><span class="canto-text">鄉郊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="countryside" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">stone cottage</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏠</span><span class="canto-text">石屋</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="stone cottage" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cottage</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏡</span><span class="canto-text">鄉村小屋</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cottage" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">thatched roof</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏠</span><span class="canto-text">茅草屋頂</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="thatched roof" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">traditional</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📜</span><span class="canto-text">傳統嘅</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="traditional" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">old building</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">舊建築</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="old building" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">river</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌊</span><span class="canto-text">河</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="river" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">stream</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💧</span><span class="canto-text">小溪</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="stream" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">bridge</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌉</span><span class="canto-text">橋</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="bridge" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">water mill</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⚙️</span><span class="canto-text">水磨坊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="water mill" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">footpath</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥾</span><span class="canto-text">行人小徑</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="footpath" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">walking trail</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚶</span><span class="canto-text">步行路線</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="walking trail" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">field</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌾</span><span class="canto-text">田野</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="field" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">sheep</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🐑</span><span class="canto-text">羊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="sheep" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">church</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⛪</span><span class="canto-text">教堂</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="church" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">village centre</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏘️</span><span class="canto-text">村中心</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="village centre" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">pretty</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✨</span><span class="canto-text">好靚 / 漂亮</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="pretty" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">peaceful</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌿</span><span class="canto-text">寧靜</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="peaceful" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">picturesque</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌄</span><span class="canto-text">風景如畫</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="picturesque" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">beautiful countryside</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌄</span><span class="canto-text">好靚嘅鄉郊風景</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="beautiful countryside" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's a beautiful village.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏘️</span><span class="canto-text">呢條村好靚。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's a beautiful village." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's very peaceful.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌿</span><span class="canto-text">呢度好寧靜。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's very peaceful." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">How long is the walk?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚶</span><span class="canto-text">行呢段路要幾耐？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How long is the walk?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is the footpath?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🥾</span><span class="canto-text">行人小徑喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is the footpath?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Is it far?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📍</span><span class="canto-text">遠唔遠？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Is it far?" type="button">🔊 播放發音</button></div></td>
+</tr><tr><td><div class="english-text">Is it close?</div></td><td><div class="canto-cell"><span class="canto-icon">📍</span><span class="canto-text">近唔近？</span></div></td><td><div class="action-btns"><button class="btn-audio" data-speech="Is it close?" type="button">🔊 播放發音</button></div></td></tr>
+<tr>
+<td><div class="english-text">We need to change at Reading.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚆</span><span class="canto-text">我哋要喺 Reading 轉車。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="We need to change at Reading." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Which platform?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">邊個月台？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Which platform?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">The train to Moreton-in-Marsh</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚆</span><span class="canto-text">去 Moreton-in-Marsh 嘅火車</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="The train to Moreton-in-Marsh" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-glasgow">
+<div class="section-title">🏙️ 主題 9：格拉斯哥</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">Glasgow</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏙️</span><span class="canto-text">格拉斯哥</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Glasgow" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Glasgow city centre</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏙️</span><span class="canto-text">格拉斯哥市中心</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Glasgow city centre" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Glasgow Central Station</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚉</span><span class="canto-text">格拉斯哥中央車站</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Glasgow Central Station" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">George Square</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">喬治廣場</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="George Square" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">City Chambers</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">市政廳</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="City Chambers" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Merchant City</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏙️</span><span class="canto-text">Merchant City</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Merchant City" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Glasgow Cathedral</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⛪</span><span class="canto-text">格拉斯哥大教堂</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Glasgow Cathedral" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Necropolis</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🪦</span><span class="canto-text">墓園</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Necropolis" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Burrell Collection</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🖼️</span><span class="canto-text">Burrell Collection</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Burrell Collection" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Riverside Museum</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚢</span><span class="canto-text">Riverside Museum</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Riverside Museum" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Ashton Lane</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🍽️</span><span class="canto-text">Ashton Lane</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Ashton Lane" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">University of Glasgow</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎓</span><span class="canto-text">格拉斯哥大學</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="University of Glasgow" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Kelvingrove</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">Kelvingrove</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Kelvingrove" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cathedral</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⛪</span><span class="canto-text">大教堂</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cathedral" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cemetery</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🪦</span><span class="canto-text">墓園</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cemetery" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">museum</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">博物館</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="museum" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">art gallery</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🖼️</span><span class="canto-text">美術館</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="art gallery" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">collection</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🖼️</span><span class="canto-text">收藏</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="collection" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">university</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎓</span><span class="canto-text">大學</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="university" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">campus</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏫</span><span class="canto-text">校園</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="campus" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">quadrangle</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">四方院 / 中庭</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="quadrangle" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cloisters</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">迴廊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cloisters" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">historic building</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📜</span><span class="canto-text">歷史建築</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="historic building" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">viewpoint</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👀</span><span class="canto-text">觀景點</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="viewpoint" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">organ</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎹</span><span class="canto-text">管風琴</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="organ" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">organ recital</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎼</span><span class="canto-text">管風琴演奏</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="organ recital" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">free concert</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎵</span><span class="canto-text">免費音樂會</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="free concert" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">waterfront</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌊</span><span class="canto-text">河畔</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="waterfront" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">river</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌊</span><span class="canto-text">河</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="river" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">architecture</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">建築</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="architecture" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">exhibition</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🖼️</span><span class="canto-text">展覽</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="exhibition" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-edinburgh">
+<div class="section-title">🏰 主題 10：愛丁堡</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">Edinburgh</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏰</span><span class="canto-text">愛丁堡</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Edinburgh" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Edinburgh Castle</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏰</span><span class="canto-text">愛丁堡城堡</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Edinburgh Castle" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Royal Mile</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👑</span><span class="canto-text">皇家一英里</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Royal Mile" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Lawnmarket</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏘️</span><span class="canto-text">Lawnmarket</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Lawnmarket" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">St Giles' Cathedral</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⛪</span><span class="canto-text">聖吉爾斯大教堂</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="St Giles' Cathedral" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Palace of Holyroodhouse</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👑</span><span class="canto-text">荷里路德宮</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Palace of Holyroodhouse" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Scottish Parliament</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">蘇格蘭國會</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Scottish Parliament" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">One O'Clock Gun</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💥</span><span class="canto-text">一點鐘鳴炮</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="One O'Clock Gun" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">castle</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏰</span><span class="canto-text">城堡</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="castle" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">palace</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👑</span><span class="canto-text">皇宮</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="palace" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cathedral</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⛪</span><span class="canto-text">大教堂</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cathedral" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">parliament</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">國會</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="parliament" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">royal</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👑</span><span class="canto-text">皇家</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="royal" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Old Town</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏘️</span><span class="canto-text">舊城區</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Old Town" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">historic</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📜</span><span class="canto-text">歷史悠久</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="historic" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cobbled street</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🪨</span><span class="canto-text">石仔路</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cobbled street" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cannon</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💥</span><span class="canto-text">大炮</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cannon" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">viewpoint</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👀</span><span class="canto-text">觀景點</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="viewpoint" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">architecture</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏛️</span><span class="canto-text">建築</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="architecture" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">spectacular</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✨</span><span class="canto-text">壯觀</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="spectacular" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">historic building</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📜</span><span class="canto-text">歷史建築</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="historic building" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">The view is beautiful.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌇</span><span class="canto-text">個景好靚。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="The view is beautiful." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's very historic.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📜</span><span class="canto-text">呢度好有歷史。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's very historic." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's spectacular.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✨</span><span class="canto-text">好壯觀。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's spectacular." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Where is the One O'Clock Gun?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🕐</span><span class="canto-text">一點鐘鳴炮喺邊度？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Where is the One O'Clock Gun?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Two tickets to Edinburgh Castle, please.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎟️</span><span class="canto-text">唔該要兩張愛丁堡城堡門票。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Two tickets to Edinburgh Castle, please." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Can we buy tickets here?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🎫</span><span class="canto-text">我哋可唔可以喺度買飛？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Can we buy tickets here?" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="section-block" id="sec-highlands">
+<div class="section-title">⛰️ 主題 11：蘇格蘭高地</div>
+<div class="table-card">
+<table>
+<thead><tr><th>英文</th><th>廣東話意思</th><th>播放發音</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="english-text">Scotland</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏴</span><span class="canto-text">蘇格蘭</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Scotland" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Scottish Highlands</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⛰️</span><span class="canto-text">蘇格蘭高地</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Scottish Highlands" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Highlands</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⛰️</span><span class="canto-text">高地</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Highlands" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">mountain</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⛰️</span><span class="canto-text">山</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="mountain" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">valley</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏞️</span><span class="canto-text">山谷</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="valley" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">loch</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌊</span><span class="canto-text">蘇格蘭湖泊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="loch" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">river</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌊</span><span class="canto-text">河</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="river" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">waterfall</div></td>
+<td><div class="canto-cell"><span class="canto-icon">💦</span><span class="canto-text">瀑布</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="waterfall" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">forest</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌲</span><span class="canto-text">森林</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="forest" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">countryside</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌿</span><span class="canto-text">鄉郊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="countryside" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">village</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏘️</span><span class="canto-text">村莊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="village" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">ruins</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏚️</span><span class="canto-text">遺跡</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="ruins" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">castle</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🏰</span><span class="canto-text">城堡</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="castle" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">scenery</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌄</span><span class="canto-text">風景</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="scenery" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">view</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👀</span><span class="canto-text">景色</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="view" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">viewpoint</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👀</span><span class="canto-text">觀景點</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="viewpoint" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Highland cow</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🐂</span><span class="canto-text">高地牛</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Highland cow" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">cow</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🐄</span><span class="canto-text">牛</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="cow" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">sheep</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🐑</span><span class="canto-text">羊</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="sheep" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">deer</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🦌</span><span class="canto-text">鹿</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="deer" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">beautiful scenery</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌄</span><span class="canto-text">好靚嘅風景</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="beautiful scenery" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">spectacular view</div></td>
+<td><div class="canto-cell"><span class="canto-icon">✨</span><span class="canto-text">好壯觀嘅景色</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="spectacular view" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">very peaceful</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌿</span><span class="canto-text">好寧靜</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="very peaceful" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">remote</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🗺️</span><span class="canto-text">偏遠</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="remote" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">It's beautiful here.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🌄</span><span class="canto-text">呢度好靚。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="It's beautiful here." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Look at the view.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">👀</span><span class="canto-text">睇下個景。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Look at the view." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">I want to take a photo.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📸</span><span class="canto-text">我想影相。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="I want to take a photo." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Can you take a photo for us?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">📸</span><span class="canto-text">可唔可以幫我哋影張相？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Can you take a photo for us?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Can we stop here?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🛑</span><span class="canto-text">我哋可唔可以喺度停？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Can we stop here?" type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">Let's get out and have a look.</div></td>
+<td><div class="canto-cell"><span class="canto-icon">🚶</span><span class="canto-text">我哋落車睇下。</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="Let's get out and have a look." type="button">🔊 播放發音</button></div></td>
+</tr>
+<tr>
+<td><div class="english-text">How long are we stopping here?</div></td>
+<td><div class="canto-cell"><span class="canto-icon">⏱️</span><span class="canto-text">我哋喺度停幾耐？</span></div></td>
+<td><div class="action-btns"><button class="btn-audio" data-speech="How long are we stopping here?" type="button">🔊 播放發音</button></div></td>
+</tr></tbody>
+</table>
+</div>
+</div>
+<div class="tip-banner"><strong>學習建議：</strong> 旅程前逐個主題溫習；按「播放發音」聽英式發音，再跟住讀一次。</div>
+</div>
+<script>
+var danielVoiceObj=null;
+function updateSpeedDisplay(){
+  var s=document.getElementById('speedRange');
+  document.getElementById('speedVal').textContent=parseFloat(s.value).toFixed(2)+'x';
+}
+function findDanielVoice(){
+  if(!('speechSynthesis' in window))return;
+  var v=speechSynthesis.getVoices();
+  danielVoiceObj=null;
+  for(var i=0;i<v.length;i++) if(v[i].name.indexOf('Daniel')!==-1 && (v[i].lang==='en-GB'||v[i].lang==='en_GB')){danielVoiceObj=v[i];return;}
+  for(var j=0;j<v.length;j++) if(v[j].name.indexOf('Daniel')!==-1){danielVoiceObj=v[j];return;}
+  for(var k=0;k<v.length;k++) if(v[k].lang==='en-GB'||v[k].lang==='en_GB'){danielVoiceObj=v[k];return;}
+}
+function playText(text){
+  if(!('speechSynthesis' in window)){alert('此瀏覽器不支援語音播放');return;}
+  speechSynthesis.cancel();
+  var u=new SpeechSynthesisUtterance(text);
+  u.rate=parseFloat(document.getElementById('speedRange').value)||0.7;
+  if(danielVoiceObj){u.voice=danielVoiceObj;u.lang=danielVoiceObj.lang;} else u.lang='en-GB';
+  speechSynthesis.speak(u);
+}
+function switchTheme(theme){
+  document.querySelectorAll('.pill-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-theme')===theme);});
+  document.querySelectorAll('.section-block').forEach(function(s){s.style.display=(theme==='all'||s.id==='sec-'+theme)?'block':'none';});
+  document.getElementById('searchInput').value='';
+}
+function doSearch(){
+  var q=document.getElementById('searchInput').value.toLowerCase().trim();
+  if(!q){
+    var a=document.querySelector('.pill-btn.active');
+    switchTheme(a?a.getAttribute('data-theme'):'all');
+    return;
+  }
+  document.querySelectorAll('.section-block').forEach(function(s){s.style.display='block';});
+  document.querySelectorAll('tbody tr').forEach(function(r){r.style.display=r.innerText.toLowerCase().indexOf(q)!==-1?'':'none';});
+}
+document.getElementById('speedRange').addEventListener('input',updateSpeedDisplay);
+document.getElementById('searchInput').addEventListener('input',doSearch);
+document.addEventListener('click',function(e){
+  var b=e.target.closest('.btn-audio'); if(b)playText(b.getAttribute('data-speech'));
+  var p=e.target.closest('.pill-btn'); if(p)switchTheme(p.getAttribute('data-theme'));
+});
+findDanielVoice();
+if('speechSynthesis' in window)speechSynthesis.onvoiceschanged=findDanielVoice;
+</script>
+</body>
+</html>
